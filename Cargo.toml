@@ -1,0 +1,17 @@
+[package]
+name = "floreum_kickstart"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "floreum_kickstart"
+test = false
+bench = false
+
+[dependencies]
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
