@@ -1,10 +1,10 @@
 #![no_std]
 #![no_main]
-mod syscall;
-mod debug;
 mod abort;
-use core::panic::PanicInfo;
+mod debug;
+mod syscall;
 use crate::abort::abort;
+use core::panic::PanicInfo;
 #[panic_handler]
 fn panic(info: &PanicInfo) -> ! {
     debug!("{}", info);
